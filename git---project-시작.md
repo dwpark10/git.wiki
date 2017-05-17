@@ -17,7 +17,7 @@ $ chmod a+x ~/bin/repo
 * repo init
 
 git clone에 해당하는 작업.
-> repo init -u ssh://[레파지토리 URL]/manifest -b [브렌치]
+> repo init -u ssh://[레파지토리 URL]/manifest -b [브렌치]  
 (마스터를 통째로 받으려면 -b 뒤로 생략)
 
 위 명령을 실행하면 URL에 접근해서 manifest에 설정된 default.xml파일을 읽어서 git clone할 준비를 하는것
